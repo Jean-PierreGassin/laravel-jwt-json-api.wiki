@@ -12,6 +12,8 @@
 
 3. You can find all routes in `routes.php` and send all API requests to `http://localhost/api/`
 
+4. If you're using Docker, you'll need to enter your PHP container and execute a `php artisan migrate` command in the /app directory
+
 ## Default routes
 POST `http://localhost/api/user/register`
 ```
